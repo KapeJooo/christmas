@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Merry Christmas, Ella</title>
+<meta name="claude:search" content="An animated 3D voxel bouquet of pink and white lilies. Tiny glowing cubes rain down and assemble into stems, buds and blooms on a dark background. Drag to rotate it or press Replay.">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0f0e11}
+canvas{display:block;touch-action:none;cursor:grab}
+#veil{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 45%,#000a),repeating-linear-gradient(#ffffff04 0 1px,transparent 1px 5px)}
+#intro{position:fixed;inset:0;display:grid;place-content:center;text-align:center;gap:35vh;pointer-events:none;color:#fff3;font:italic 32px Georgia,serif;animation:out .6s .15s forwards}
+#intro small{font:11px Georgia,serif;letter-spacing:.3em}
+@keyframes out{to{opacity:0}}
+button{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#17331f;color:#cfe8d2;border:0;border-radius:20px;padding:10px 18px;font:14px system-ui}
+button{top:calc(12px + env(safe-area-inset-top,0px));bottom:auto!important}
+#card{position:fixed;box-sizing:border-box;right:16px;top:50%;width:340px;max-height:80%;overflow:auto;padding:20px 22px;background:#fff8ee;color:#3a1a1f;border:3px double #b3132b;border-radius:8px;font:15px/1.55 Georgia,serif;opacity:0;visibility:hidden;transform:translateY(-46%);transition:opacity 1s,transform 1s,visibility 1s}
+#card.on{opacity:1;visibility:visible;transform:translateY(-50%)}
+#card h1{font-size:19px;color:#a4122a;margin:0}
+@media(max-aspect-ratio:23/20){#card{top:auto;left:12px;right:12px;width:auto;max-height:37%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateY(12px)}#card.on{transform:none}}
+</style></head><body>
+<div id="veil"></div><div id="intro">my darling<small>LOADING</small></div>
+<div id="card">
+<h1>Merry Christmas, my asawa Ella! ❤️🎄</h1>
+<p>Sa dami ng taong pwedeng dumating sa buhay ko, sobrang thankful ako kay Lord dahil nakilala kita.</p>
+<p>Ngayong Pasko, wala akong hinihiling na mamahaling regalo. Sana maging masaya ka, maging healthy, at matupad lahat ng pangarap mo. At sana dumating ang Paskong hindi na tayo magkalayo.</p>
+<p>Pasensya na sa mga pagkukulang ko. Hindi ako perpekto, pero gusto kong patuloy na matutong mahalin ka sa paraang nararapat sa’yo.</p>
+<p>Kahit may libo-libong bersyon ng buhay natin, ikaw pa rin ang gusto ko.</p>
+<p><em>I love you in a thousand ways, in a thousand lifetimes, and in every universe imaginable.</em></p>
+<p>Mahal na mahal kita, asawa ko. ❤️</p>
+</div>
+<button id="replay">Replay</button>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module" src="main.js"></script>
+</body></html>
